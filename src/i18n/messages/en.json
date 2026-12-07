@@ -69,7 +69,7 @@
         "description": "Follow your volume, estimated one-rep max and personal records for every exercise."
       },
       "5": {
-        "title": "1,376 exercises and ready programs",
+        "title": "A growing exercise library and ready programs",
         "description": "Every exercise has an English and Arabic name. Start a ready-made program or build your own routine."
       },
       "6": {
@@ -119,7 +119,7 @@
   },
   "pricing": {
     "title": "Simple pricing",
-    "subtitle": "The core app is free, with no limits on logging, routines or history. Pro adds deeper analysis and personalization.",
+    "subtitle": "The core app is free, with no limits on logging, routines or history. Pro adds a muscle recovery map, advanced analytics and themes.",
     "free": {
       "name": "Free",
       "price": "$0",
@@ -128,7 +128,7 @@
         "Unlimited workout logging",
         "Unlimited routines and full history",
         "Progress charts and personal records",
-        "1,376 exercises and ready programs",
+        "A growing exercise library and ready programs",
         "One digital gym pass",
         "English and Arabic"
       ]
@@ -137,11 +137,9 @@
       "name": "Ironix Pro",
       "features": [
         "Everything in Free",
-        "Muscle recovery map and fatigue tracking",
-        "Advanced analytics: one-rep max trends and volume per muscle",
-        "Spreadsheet export (CSV)",
-        "All themes and gym pass skins",
-        "Unlimited gym passes"
+        "Muscle recovery map",
+        "Advanced analytics for strength trends and training volume",
+        "All themes and skins"
       ]
     },
     "plans": {
@@ -154,9 +152,9 @@
       "P1Y": "/ year",
       "LIFETIME": "one-time"
     },
-    "trial": "Free trial included",
+    "trial": "Free trial available on this plan",
     "bestValue": "Best value",
-    "note": "Prices are in US dollars. The App Store or Google Play shows your price in local currency, and it may be lower in your country. Cancel anytime from your store account.",
+    "note": "Prices are shown in US dollars. The App Store or Google Play displays the price and currency for your account before purchase. Cancel anytime from your store account.",
     "unavailable": "Pro prices will be shown here at launch."
   },
   "downloadCta": {
@@ -184,11 +182,11 @@
     "questions": {
       "1": {
         "question": "Does Ironix work without internet?",
-        "answer": "Yes. Every set you log is saved on your phone first. When you are back online and signed in, it is backed up to your account."
+        "answer": "Yes. Every set you log is saved on your phone first. When you are back online, signed in, and have enabled cloud sync, it is backed up to your account."
       },
       "2": {
         "question": "Is Ironix free?",
-        "answer": "Yes. Logging, routines, your full history, progress charts and personal records are free with no limits. Ironix Pro is an optional subscription for the muscle recovery map, advanced analytics, spreadsheet (CSV) export and extra themes."
+        "answer": "Yes. Logging, routines, your full history, progress charts and personal records are free with no limits. Ironix Pro is optional and adds a muscle recovery map, advanced analytics and themes. Trial availability depends on the plan shown in the store."
       },
       "3": {
         "question": "Which phones does Ironix support?",
@@ -230,22 +228,23 @@
   "privacy": {
     "metadata": {
       "title": "Privacy Policy - Ironix",
-      "description": "How Ironix collects, uses, shares and protects your personal data, and the choices and rights you have."
+      "description": "How Ironix collects, uses, shares and protects your personal data, and the choices and rights you have.",
+      "last_updated": "December 2, 2026"
     },
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: September 25, 2026",
+    "lastUpdated": "Last updated: December 2, 2026",
     "sections": {
       "1": {
         "heading": "Who we are and scope",
-        "content": "This Privacy Policy explains how Ironix (\"Ironix\", \"we\", \"us\") collects, uses, shares and protects personal data when you use the Ironix mobile app for Android and iOS (the \"App\"), visit this website (the \"Website\") or otherwise communicate with us. Together these are the \"Services\". Ironix also operates a web dashboard that is restricted to authorised staff and is not offered to the public.\n\nData controller. The Services are operated by [Legal entity name], registered at [Registered address], company registration number [Company registration number]. Unless this policy says otherwise, we are the controller of the personal data described here.\n\nData protection contact. [Data Protection Officer or EU/UK representative details, if applicable]. You can always reach us at {email}.\n\nHow the App works. Ironix is an offline-first fitness and workout-tracking app. Your data is stored on your device and is synced to our cloud backend only when you are signed in and have consented to sync. You can also use the App as a guest, without an account, in which case your data stays on your device."
+        "content": "This Privacy Policy explains how Ironix (\"Ironix\", \"we\", \"us\") collects, uses, shares and protects personal data when you use the Ironix mobile app for Android and iOS (the \"App\"), visit this website (the \"Website\") or otherwise communicate with us. Together these are the \"Services\". Ironix also operates a web dashboard that is restricted to authorised staff and is not offered to the public.\n\nData controller. The Services are operated by the individual developer who publishes Ironix under the developer name Panda.Tech Studio. For questions or requests about personal data, contact the data controller at {email}.\n\nData protection contact. For data-protection questions or rights requests, contact us at {email}. If a separate representative is required for a particular jurisdiction, we will provide the relevant contact details in the notice that applies there.\n\nHow the App works. Ironix is an offline-first fitness and workout-tracking app. Your data is stored on your device and is synced to our cloud backend only when you are signed in and have consented to sync. You can also use the App as a guest, without an account, in which case your data stays on your device."
       },
       "2": {
         "heading": "Information we collect",
-        "content": "2.1 Information you provide\n\n• Account details: your name or display name, email address and a password if you sign up with email.\n• Social sign-in: if you sign in with Google, Apple, Facebook, Kakao, WeChat, QQ, VK or Yandex, we receive the account identifier and the profile information you authorise that provider to share, typically your name, email address and profile picture.\n• Profile and fitness details: profile photo (avatar), age, gender, height, weight and body-weight history, fitness goal, experience level and training frequency.\n• Workout data: exercises, sets, reps, weight, RPE, duration and notes.\n• Gym membership cards: card name, barcode data, and card image and colours.\n• Body measurements, injury information, and progress-photo details (date, pose, weight and notes). The photo image itself stays on your device. This information is backed up to your account only if you turn on the body-data consent in the App; otherwise it stays on your device.\n• Favourite exercises and the workout routines you create.\n• Preferences: units, language, theme, notification settings and your consent choices.\n• Communications: messages you send to us, for example to {email}.\n\n2.2 Information created or collected automatically\n\n• Derived data: experience points (XP), level, streaks, achievements, muscle-recovery statistics and personal records, calculated from your workouts.\n• Analytics and diagnostics: product usage events (PostHog and Firebase Analytics) and crash reports with device and operating-system information (Firebase Crashlytics). These are subject to your consent where the law requires it (see section 3).\n• Push notifications: a push token (Firebase Cloud Messaging or Apple Push Notification service) and your app user ID, stored on our servers so that we can deliver notifications to your device.\n• Subscription status: purchase and entitlement information processed by RevenueCat and linked to your account ID. We never receive your payment card details.\n• Sync information: technical records such as timestamps and deletion markers that keep your devices consistent.\n• Website data: see section 11.\n\n2.3 Information from third parties and optional integrations\n\nThe following apply only if you choose to enable or use them.\n\n• Health Connect (Android) or Apple HealthKit (iOS): the App writes your workouts (type, start and end time, and notes) to the health store on your device.\n• Strava: you link your Strava account through Strava's OAuth flow, and the token exchange is performed by an Ironix server function. What Strava receives and stores is governed by your Strava settings and Strava's privacy policy.\n• Calendar sync: scheduled workouts are synced with Google Calendar or Apple Calendar.\n\n2.4 Device permissions\n\nEvery permission is optional and is requested only when you use the related feature. You can change or withdraw a permission at any time in your device settings, although the related feature may then stop working.\n\n• Camera: to scan gym-card barcodes and to take progress photos.\n• Photo library: to choose avatar and gym-card images and to save summary images.\n• Notifications: for workout reminders, streak alerts and campaign messages.\n• Location: only if you use outdoor tracking or nearby-gym features.\n• Bluetooth: to connect heart-rate monitors.\n• Microphone: to record voice notes."
+        "content": "2.1 Information you provide\n\n• Account details: your name or display name, email address and a password if you sign up with email.\n• Social sign-in: if you sign in with Google, Apple, Facebook, Kakao, WeChat, QQ, VK or Yandex, we receive the account identifier and the profile information you authorise that provider to share, typically your name, email address and profile picture.\n• Profile and fitness details: profile photo (avatar), age, gender, height, weight and body-weight history, fitness goal, experience level and training frequency.\n• Workout data: exercises, sets, reps, weight, RPE, duration and notes.\n• Gym membership cards: card name, barcode data, and card image and colours.\n• Body measurements, injury information, and progress-photo details (date, pose, weight and notes). The photo image itself stays on your device. This information is backed up to your account only if you turn on the body-data consent in the App; otherwise it stays on your device.\n• Favourite exercises and the workout routines you create.\n• Preferences: units, language, theme, notification settings and your consent choices.\n• Communications: messages you send to us, for example to {email}.\n• Launch waitlist: If the form is available and you submit it, we collect your email address, the site language, the page location of the form, and campaign tags in the page URL. We send these details to Supabase to manage the list and use your email only to tell you when Ironix launches. Email {email} to request removal.\n\n2.2 Information created or collected automatically\n\n• Derived data: experience points (XP), level, streaks, achievements, muscle-recovery statistics and personal records, calculated from your workouts.\n• Analytics and diagnostics: product usage events (PostHog and Firebase Analytics) and crash reports with device and operating-system information (Firebase Crashlytics). These are subject to your consent where the law requires it (see section 3).\n• Approximate country or region: when the App opens, it reads a two-letter code from your SIM or mobile network when available, otherwise from your device region setting. We may store it in your profile and, if you are signed in with cloud sync enabled, on our servers. It helps us select country-relevant campaign notifications; it does not reveal your precise location, require location permission or support advertising.\n• Push notifications: a push token (Firebase Cloud Messaging or Apple Push Notification service) and your app user ID, stored on our servers so that we can deliver notifications to your device.\n• Subscription status: purchase and entitlement information processed by RevenueCat and linked to your account ID. We never receive your payment card details.\n• Sync information: technical records such as timestamps and deletion markers that keep your devices consistent.\n• Website data: see section 11.\n\n2.3 Information from third parties and optional integrations\n\nThe following apply only if you choose to enable or use them.\n\n• Health Connect (Android) or Apple HealthKit (iOS): the App writes your workouts (type, start and end time, and notes) to the health store on your device.\n• Strava: you link your Strava account through Strava's OAuth flow, and the token exchange is performed by an Ironix server function. What Strava receives and stores is governed by your Strava settings and Strava's privacy policy.\n• Calendar sync: scheduled workouts are synced with Google Calendar or Apple Calendar.\n\n2.4 Device permissions\n\nEvery permission is optional and is requested only when you use the related feature. You can change or withdraw a permission at any time in your device settings, although the related feature may then stop working.\n\n• Camera: to scan gym-card barcodes and to take progress photos.\n• Photo library: to choose avatar and gym-card images and to save summary images.\n• Notifications: for workout reminders, streak alerts and campaign messages.\n• Location: only if you use outdoor tracking or nearby-gym features.\n• Bluetooth: to connect heart-rate monitors.\n• Microphone: to record voice notes."
       },
       "3": {
         "heading": "How we use information and our legal bases",
-        "content": "We use personal data only for the purposes below. Where the EU or UK GDPR applies, we rely on the legal basis shown for each purpose.\n\n• Providing the App: creating and managing your account, authenticating you, syncing your data between devices, managing your subscription status and giving support. Legal basis: performance of a contract (Article 6(1)(b)).\n• Features you request: gym cards, reminders, and optional integrations such as Health Connect, HealthKit, Strava and calendar sync. Legal basis: performance of a contract and, where a feature depends on a device permission or a third-party connection you enable, your consent (Article 6(1)(a)).\n• Product analytics and crash diagnostics: understanding how the App is used and fixing crashes. Legal basis: your consent where the law requires it, and otherwise our legitimate interest in keeping the App reliable and improving it (Article 6(1)(f)). You can opt out in the consent dialog or in Settings.\n• Push notifications and campaign messages: your consent, which you can withdraw in your device or App settings.\n• Health and fitness data: information such as body weight, measurements and injury information can reveal health details, which is a special category of personal data. We process it only on the basis of your explicit consent (Article 9(2)(a)), which you give when you choose to enter it or enable the related feature.\n• Security, fraud prevention and abuse prevention, and enforcing our Terms: our legitimate interests (Article 6(1)(f)).\n• Legal compliance: meeting legal obligations and responding to lawful requests from authorities (Article 6(1)(c)).\n\nWe do not sell your personal data and we do not use it to target advertising. We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects."
+        "content": "We use personal data only for the purposes below. Where the EU or UK GDPR applies, we rely on the legal basis shown for each purpose.\n\n• Providing the App: creating and managing your account, authenticating you, syncing your data between devices, managing your subscription status and giving support. Legal basis: performance of a contract (Article 6(1)(b)).\n• Features you request: gym cards, reminders, and optional integrations such as Health Connect, HealthKit, Strava and calendar sync. Legal basis: performance of a contract and, where a feature depends on a device permission or a third-party connection you enable, your consent (Article 6(1)(a)).\n• Product analytics and crash diagnostics: understanding how the App is used and fixing crashes. Legal basis: your consent where the law requires it, and otherwise our legitimate interest in keeping the App reliable and improving it (Article 6(1)(f)). You can opt out in the consent dialog or in Settings.\n• Push notifications and campaign messages: we use the approximate country or region code described in section 2.2 to select country-relevant campaigns. Notifications are sent subject to your notification consent, which you can withdraw in your device or App settings.\n• Health and fitness data: information such as body weight, measurements and injury information can reveal health details, which is a special category of personal data. We process it only on the basis of your explicit consent (Article 9(2)(a)), which you give when you choose to enter it or enable the related feature.\n• Security, fraud prevention and abuse prevention, and enforcing our Terms: our legitimate interests (Article 6(1)(f)).\n• Legal compliance: meeting legal obligations and responding to lawful requests from authorities (Article 6(1)(c)).\n\nWe do not sell your personal data and we do not use it to target advertising. We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects."
       },
       "4": {
         "heading": "Sharing and processors",
@@ -257,11 +256,11 @@
       },
       "6": {
         "heading": "Retention",
-        "content": "• Account life: we keep your account data for as long as your account exists. Guest data stays on your device until you delete the App or clear its data.\n• Account deletion: you can delete your account in the App under Settings > Delete account. This deletes your account and all server-side data (profile, workouts, sets, gym cards, weight history, body measurements, injury information, progress-photo details, favourite exercises, your routines, gamification data, subscription record and push tokens) and clears local data on your device. Push tokens are removed when the account is deleted.\n• Deletion markers (tombstones): when you delete a workout, measurement, injury, favourite exercise or routine, we keep a deletion marker for up to 180 days so that your other devices learn about the deletion, after which it is permanently purged.\n• Backups: deleted data may remain in encrypted backups of our hosting provider for a limited period until they are overwritten. [Backup retention period].\n• Analytics and diagnostics: retained for the period configured in each provider's account. [Analytics retention period].\n• Support messages: kept for as long as needed to handle your request and any follow-up.\n• Third parties: data held by independent providers, such as app stores, Strava or health platforms, is retained under their own policies."
+        "content": "• Account life: we keep your account data for as long as your account exists. Guest data stays on your device until you delete the App or clear its data.\n• Account deletion: you can delete your account in the App under Settings > Delete account. This deletes your account and all server-side data (profile, workouts, sets, gym cards, weight history, body measurements, injury information, progress-photo details, favourite exercises, your routines, gamification data, subscription record and push tokens) and clears local data on your device. Push tokens are removed when the account is deleted.\n• Deletion markers (tombstones): when you delete a workout, measurement, injury, favourite exercise or routine, we keep a deletion marker for up to 180 days so that your other devices learn about the deletion, after which it is permanently purged.\n• Backups: deleted data may remain in backups retained by our hosting provider until those backups expire under the provider's current schedule. The exact retention period can vary by service and plan.\n• Analytics and diagnostics: these are retained according to the settings configured for each analytics or diagnostics provider. Contact us if you need a provider-specific retention detail.\n• Support messages: kept for as long as needed to handle your request and any follow-up.\n• Third parties: data held by independent providers, such as app stores, Strava or health platforms, is retained under their own policies."
       },
       "7": {
         "heading": "Your rights",
-        "content": "Depending on where you live, you may have the following rights. We honour them for all users where reasonably possible.\n\nIf you are in the EEA, the United Kingdom or Switzerland:\n\n• Access: get a copy of your personal data and information about how we use it.\n• Rectification: correct inaccurate or incomplete data.\n• Erasure: have your data deleted.\n• Portability: receive your data in a structured, commonly used, machine-readable format.\n• Restriction: ask us to limit how we use your data in certain cases.\n• Objection: object to processing based on our legitimate interests.\n• Withdraw consent: withdraw any consent you gave at any time, without affecting processing that took place before withdrawal.\n• Complaint: lodge a complaint with your local data protection supervisory authority.\n\nIf you are a California resident (CCPA/CPRA) or live in a US state with a similar law, you can request to know and access the personal information we hold, to delete it, to correct it, and to receive a portable copy. You also have the right to opt out of the sale or sharing of personal information (we do not sell or share it for cross-context behavioural advertising), to limit the use of sensitive personal information (we use it only to provide the Services you request), and not to be discriminated against for exercising your rights. The categories of personal information we collect are described in section 2: identifiers, health and fitness information, commercial (subscription) information, app activity, location where you use location features, and audio for voice notes. You may use an authorised agent to make a request.\n\nHow to exercise your rights. You can edit much of your data directly in the App, opt out of analytics in the consent dialog or Settings, and delete your account and server-side data in Settings > Delete account. For any other request, email {email}. We may need to verify your identity first. We respond within 30 days, and if we need more time where the law allows, we will tell you why."
+        "content": "Depending on where you live, you may have the following rights. We honour them for all users where reasonably possible.\n\nIf you are in the EEA, the United Kingdom or Switzerland:\n\n• Access: get a copy of your personal data and information about how we use it.\n• Rectification: correct inaccurate or incomplete data.\n• Erasure: have your data deleted.\n• Portability: receive your data in a structured, commonly used, machine-readable format.\n• Restriction: ask us to limit how we use your data in certain cases.\n• Objection: object to processing based on our legitimate interests.\n• Withdraw consent: withdraw any consent you gave at any time, without affecting processing that took place before withdrawal.\n• Complaint: lodge a complaint with your local data protection supervisory authority.\n\nIf you are a California resident (CCPA/CPRA) or live in a US state with a similar law, you can request to know and access the personal information we hold, to delete it, to correct it, and to receive a portable copy. You also have the right to opt out of the sale or sharing of personal information (we do not sell or share it for cross-context behavioural advertising), to limit the use of sensitive personal information (we use it only to provide the Services you request), and not to be discriminated against for exercising your rights. The categories of personal information we collect are described in section 2: identifiers, health and fitness information, commercial (subscription) information, app activity, the approximate country or region code described in section 2.2, precise location only when you use location features, and audio for voice notes. You may use an authorised agent to make a request.\n\nHow to exercise your rights. You can edit much of your data directly in the App, opt out of analytics in the consent dialog or Settings, and delete your account and server-side data in Settings > Delete account. For any other request, email {email}. We may need to verify your identity first. We respond within 30 days, and if we need more time where the law allows, we will tell you why."
       },
       "8": {
         "heading": "Health and fitness data notice",
@@ -285,7 +284,7 @@
       },
       "13": {
         "heading": "Contact",
-        "content": "For privacy questions or to exercise your rights, email {email}. For product help, email {email}.\n\n[Legal entity name], [Registered address].\n\nIf you are not satisfied with our response, you have the right to complain to your local data protection supervisory authority."
+        "content": "For privacy questions or to exercise your rights, email {email}. For product help, email {email}.\n\nIf you are not satisfied with our response, you have the right to complain to your local data protection supervisory authority."
       }
     }
   },
@@ -295,11 +294,11 @@
       "description": "The terms that govern your use of the Ironix fitness app and website, including subscriptions, acceptable use and health disclaimers."
     },
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: September 25, 2026",
+    "lastUpdated": "Last updated: November 25, 2026",
     "sections": {
       "1": {
         "heading": "Acceptance and eligibility",
-        "content": "These Terms of Service (\"Terms\") are an agreement between you and [Legal entity name], registered at [Registered address] (\"Ironix\", \"we\", \"us\"). They govern your use of the Ironix mobile app for Android and iOS (the \"App\"), this website (the \"Website\") and related services (together, the \"Services\").\n\nBy downloading, installing, creating an account with or otherwise using the Services, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Services.\n\nEligibility. You must be at least 13 years old, or 16 in the EEA and the UK where the local age of digital consent requires it. If you are under the age of majority where you live, you must have your parent's or guardian's permission to use the Services, in particular before buying a subscription. Our admin dashboard is for authorised staff only."
+        "content": "These Terms of Service (\"Terms\") form an agreement between you and the individual developer who publishes Ironix under the developer name Panda.Tech Studio (\"Ironix\", \"we\", \"us\"). They govern your use of the Ironix mobile app for Android and iOS (the \"App\"), this website (the \"Website\") and related services (together, the \"Services\").\n\nBy downloading, installing, creating an account with or otherwise using the Services, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Services.\n\nEligibility. You must be at least 13 years old, or 16 in the EEA and the UK where the local age of digital consent requires it. If you are under the age of majority where you live, you must have your parent's or guardian's permission to use the Services, in particular before buying a subscription. Our admin dashboard is for authorised staff only."
       },
       "2": {
         "heading": "The service and accounts",
@@ -346,8 +345,8 @@
         "content": "To the extent permitted by law, you agree to indemnify and hold Ironix and its officers, employees and partners harmless from claims, losses and expenses (including reasonable legal fees) arising from your breach of these Terms, your misuse of the Services, or Your Content. This section does not apply where applicable consumer law does not allow it."
       },
       "13": {
-        "heading": "Governing law and general terms",
-        "content": "These Terms are governed by the laws of [Governing law and jurisdiction], and the courts of that jurisdiction will have jurisdiction over disputes, in each case subject to any mandatory consumer-protection rules of the country where you live, which continue to apply and may give you the right to bring proceedings in your local courts.\n\nThese Terms and the Privacy Policy are the entire agreement between you and Ironix about the Services. If a provision is found unenforceable, the rest remains in effect. Our failure to enforce a provision is not a waiver. You may not assign these Terms without our consent, and we may assign them in connection with a merger, acquisition or sale of assets."
+        "heading": "Consumer rights and general terms",
+        "content": "Consumer rights. These Terms do not limit consumer rights or protections that cannot be waived under the laws that apply where you live. Any dispute will be handled by a competent court under the mandatory jurisdiction rules that apply to you.\n\nThese Terms and the Privacy Policy are the entire agreement between you and Ironix about the Services. If a provision is found unenforceable, the rest remains in effect. Our failure to enforce a provision is not a waiver. You may not assign these Terms without our consent, and we may assign them in connection with a merger, acquisition or sale of assets."
       },
       "14": {
         "heading": "Changes to these Terms",
@@ -355,7 +354,7 @@
       },
       "15": {
         "heading": "Contact",
-        "content": "For questions about these Terms, email {email}. For product help, email {email}.\n\n[Legal entity name], [Registered address]."
+        "content": "For questions about these Terms, email {email}. For product help, email {email}."
       }
     }
   },

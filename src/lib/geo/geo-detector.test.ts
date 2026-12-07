@@ -27,9 +27,9 @@ describe('Geolocation & Device Language Auto-Detection', () => {
     expect(parseAcceptLanguage('de-DE,de;q=0.9')).toBeNull();
   });
 
-  it('respects hierarchy: cookie > Arabic country > Accept-Language > country > default', () => {
+  it('respects hierarchy: cookie > browser language > country > default', () => {
     expect(detectBestLocale({ country: 'SA', acceptLanguage: 'ar-EG' }, 'en')).toBe('en');
-    expect(detectBestLocale({ country: 'SA', acceptLanguage: 'en-US,en;q=0.9' }, null)).toBe('ar');
+    expect(detectBestLocale({ country: 'SA', acceptLanguage: 'en-US,en;q=0.9' }, null)).toBe('en');
     expect(detectBestLocale({ country: 'US', acceptLanguage: 'ar,en;q=0.5' }, null)).toBe('ar');
     expect(detectBestLocale({ country: 'DE', acceptLanguage: 'de-DE' }, null)).toBe('en');
     expect(detectBestLocale({ country: null, acceptLanguage: null }, null)).toBe('en');

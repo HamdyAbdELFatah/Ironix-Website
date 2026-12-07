@@ -1,5 +1,6 @@
 import { defaultLocale, locales, type Locale } from '@/i18n/config';
 import { APP_CONFIG } from '@/lib/utils/constants';
+import { getStaticPageDoc } from '@/lib/static-pages/static-pages-service';
 
 /**
  * Legal documents (Privacy Policy and Terms of Service).
@@ -72,9 +73,19 @@ export async function getLegalMetadata(
 ): Promise<LegalMetadata> {
   const safeLocale = normalizeLocale(locale);
   const messages = await loadMessages(safeLocale);
+  const localMetadata = {
+    title: messages[doc].title as string,
+    description: messages[doc].metadata.description as string,
+  };
+  if ((NATIVE_LEGAL_LOCALES as readonly string[]).includes(safeLocale)) {
+    const cms = await getStaticPageDoc(doc === 'privacy' ? 'privacy-policy' : 'terms-of-service', safeLocale);
+    const cmsSections = cms?.sections.filter((item) => item.heading?.trim() && item.content?.trim()) ?? [];
+    if (cms?.isActive && cms.locale === safeLocale && cmsSections.length > 0) {
+      return { title: cms.title, description: cms.summary || localMetadata.description };
+    }
+  }
   return {
-    title: messages[doc].title,
-    description: messages[doc].metadata.description,
+    ...localMetadata,
   };
 }
 
@@ -89,6 +100,33 @@ export async function getLegalDocument(
   const content = await loadMessages(contentLocale);
   const section = content[doc];
   const legal = content.legal;
+
+  if ((NATIVE_LEGAL_LOCALES as readonly string[]).includes(safeLocale)) {
+    const cms = await getStaticPageDoc(doc === 'privacy' ? 'privacy-policy' : 'terms-of-service', safeLocale);
+    const cmsSections = cms?.sections.filter((item) => item.heading?.trim() && item.content?.trim()) ?? [];
+    if (cms?.isActive && cms.locale === safeLocale && cmsSections.length > 0) {
+      return {
+        locale: safeLocale,
+        contentLocale: safeLocale as NativeLegalLocale,
+        isFallback: false,
+        title: cms.title,
+        lastUpdated: cms.lastUpdated,
+        sections: cmsSections.map((item) => ({
+          id: item.id,
+          heading: item.heading,
+          content: withContactEmail(item.content),
+        })),
+        chrome: {
+          backToHome: legal.backToHome,
+          badge: legal.badge,
+          contactTitle: legal[`${doc}ContactTitle`],
+          contactText: legal[`${doc}ContactText`],
+          contactEmail: cms.contactEmail || APP_CONFIG.support.email,
+        },
+        notice: null,
+      };
+    }
+  }
 
   const sections: LegalSection[] = Object.keys(section.sections)
     .sort((a, b) => Number(a) - Number(b))

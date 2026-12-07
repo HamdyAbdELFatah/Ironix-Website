@@ -31,12 +31,14 @@ async function renderPage(Page: PageComponent, locale: string) {
 
 afterEach(cleanup);
 
-describe.each(pages)('$name page', ({ Page, en, ar, enHeading, arHeading, email }) => {
+describe.each(pages)('$name page', ({ name, Page, en, ar, enHeading, arHeading, email }) => {
   it('renders in English without a notice', async () => {
     await renderPage(Page, 'en');
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(en);
     expect(screen.getByRole('heading', { name: enHeading })).toBeInTheDocument();
-    expect(screen.getByText('Last updated: September 25, 2026')).toBeInTheDocument();
+    expect(
+      screen.getByText(name === 'privacy' ? 'Last updated: December 2, 2026' : 'Last updated: November 25, 2026')
+    ).toBeInTheDocument();
     expect(screen.queryByTestId('legal-english-notice')).not.toBeInTheDocument();
     expect(screen.getByRole('link', { name: email })).toHaveAttribute('href', `mailto:${email}`);
   });
@@ -46,7 +48,9 @@ describe.each(pages)('$name page', ({ Page, en, ar, enHeading, arHeading, email 
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(ar);
     expect(screen.getByRole('heading', { name: new RegExp(arHeading) })).toBeInTheDocument();
     expect(screen.getByText('العودة إلى الصفحة الرئيسية')).toBeInTheDocument();
-    expect(screen.getByText('آخر تحديث: 25 سبتمبر 2026')).toBeInTheDocument();
+    expect(
+      screen.getByText(name === 'privacy' ? 'آخر تحديث: 2 ديسمبر 2026' : 'آخر تحديث: 25 نوفمبر 2026')
+    ).toBeInTheDocument();
     expect(screen.queryByTestId('legal-english-notice')).not.toBeInTheDocument();
   });
 });

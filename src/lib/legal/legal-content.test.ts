@@ -21,7 +21,9 @@ describe('legal content resolution', () => {
     const d = await getLegalDocument(doc, 'en');
     expect(d.isFallback).toBe(false);
     expect(d.notice).toBeNull();
-    expect(d.lastUpdated).toBe('Last updated: September 25, 2026');
+    expect(d.lastUpdated).toBe(
+      doc === 'privacy' ? 'Last updated: December 2, 2026' : 'Last updated: November 25, 2026'
+    );
     expect(d.sections.length).toBe(doc === 'privacy' ? 13 : 15);
     expect(d.sections.map((s) => s.id)).toEqual(d.sections.map((_, i) => String(i + 1)));
     for (const s of d.sections) {
@@ -36,13 +38,15 @@ describe('legal content resolution', () => {
     expect(ar.isFallback).toBe(false);
     expect(ar.notice).toBeNull();
     expect(ar.sections.length).toBe(en.sections.length);
-    expect(ar.lastUpdated).toContain('2026');
+    expect(ar.lastUpdated).toBe(
+      doc === 'privacy' ? 'آخر تحديث: 2 ديسمبر 2026' : 'آخر تحديث: 25 نوفمبر 2026'
+    );
     expect(ar.sections[0].heading).toMatch(/[؀-ۿ]/);
-    // Placeholders and contact emails must match across languages.
+    // Neither native legal document may publish unresolved template text.
     const tokens = (d: typeof en) =>
       [...new Set(d.sections.flatMap((s) => s.content.match(/\[[A-Z][^\]]+\]/g) ?? []))].sort();
-    expect(tokens(ar)).toEqual(tokens(en));
-    expect(tokens(en).length).toBeGreaterThan(0);
+    expect(tokens(en)).toEqual([]);
+    expect(tokens(ar)).toEqual([]);
   });
 
   it('unknown locales fall back to English', async () => {
@@ -76,7 +80,7 @@ describe('legal content resolution', () => {
       expect(privacy).toContain(term);
     }
     const terms = (await getLegalDocument('terms', 'en')).sections.map((s) => s.content).join('\n');
-    for (const term of ['auto-renew', APP_CONFIG.support.email, '[Governing law and jurisdiction]', 'Settings > Delete account']) {
+    for (const term of ['auto-renew', APP_CONFIG.support.email, 'consumer rights', 'Settings > Delete account']) {
       expect(terms.toLowerCase()).toContain(term.toLowerCase());
     }
   });

@@ -57,12 +57,7 @@ export function parseAcceptLanguage(header?: string | null): Locale | null {
 
 /**
  * Detects best locale given request headers
- * Precedence:
- * 1. Saved User Cookie Override (NEXT_LOCALE)
- * 2. Geolocation Country Header for Arabic-speaking markets (SA, EG, AE, ...)
- * 3. Browser / Device Accept-Language header
- * 4. Geolocation Country Header fallback (US, GB, etc.)
- * 5. Default Locale Fallback (en)
+ * Precedence: saved user choice, browser language, localized country fallback, default.
  */
 export function detectBestLocale(
   headers: {
@@ -76,16 +71,16 @@ export function detectBestLocale(
     return savedCookieLocale as Locale;
   }
 
-  // 2. Specific localized country header (e.g. SA -> ar)
-  const countryLocale = detectLocaleFromCountry(headers.country);
-  if (countryLocale && countryLocale !== defaultLocale) {
-    return countryLocale;
-  }
-
-  // 3. Browser / Device Accept-Language header (e.g. ar-EG, en-US)
+  // 2. Prefer the language the user chose in their browser.
   const browserLocale = parseAcceptLanguage(headers.acceptLanguage);
   if (browserLocale) {
     return browserLocale;
+  }
+
+  // 3. Use location only when the browser language does not match a published locale.
+  const countryLocale = detectLocaleFromCountry(headers.country);
+  if (countryLocale && countryLocale !== defaultLocale) {
+    return countryLocale;
   }
 
   // 4. Country locale fallback (e.g. US, GB -> en)
