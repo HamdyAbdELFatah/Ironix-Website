@@ -20,16 +20,14 @@ function isAppleStoreUrl(value: string): boolean {
 
 export async function GET(request: Request) {
   const country = request.headers.get('x-vercel-ip-country')?.toLowerCase();
-  const searchUrl = new URL('https://itunes.apple.com/search');
-  searchUrl.searchParams.set('term', 'Ironix');
-  searchUrl.searchParams.set('media', 'software');
-  searchUrl.searchParams.set('limit', '50');
+  const lookupUrl = new URL('https://itunes.apple.com/lookup');
+  lookupUrl.searchParams.set('bundleId', APP_BUNDLE_ID);
   if (country && /^[a-z]{2}$/.test(country)) {
-    searchUrl.searchParams.set('country', country);
+    lookupUrl.searchParams.set('country', country);
   }
 
   try {
-    const response = await fetch(searchUrl, { next: { revalidate: 300 } });
+    const response = await fetch(lookupUrl, { next: { revalidate: 300 } });
     if (response.ok) {
       const data = (await response.json()) as AppStoreSearchResponse;
       const listing = data.results?.find(

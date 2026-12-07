@@ -16,19 +16,16 @@ function envOr(value: string | undefined, fallback: string): string {
 const SITE_URL = envOr(process.env.NEXT_PUBLIC_SITE_URL, 'https://ironix-website.vercel.app').replace(/\/+$/, '');
 const SUPPORT_EMAIL = envOr(process.env.NEXT_PUBLIC_SUPPORT_EMAIL, 'hamdy.abdelfattah.mohamed@gmail.com');
 
-// Android's package URL becomes live with its Google Play listing. iOS resolves
-// the public App Store URL from the bundle ID when a visitor clicks the badge.
-// Explicit environment values still let a deployment override or disable links.
+// Pre-launch default: leave store URLs empty so GetTheApp renders the WaitlistForm
+// instead of dead 404/loop links (STO-01). Set NEXT_PUBLIC_APP_STORE_URL and
+// NEXT_PUBLIC_GOOGLE_PLAY_URL in Vercel env vars as soon as store listings go live.
 function storeUrl(value: string | undefined, fallback: string): string {
   return value === undefined ? fallback : value.trim();
 }
 
 const STORE_URLS: Record<StorePlatform, string> = {
-  ios: storeUrl(process.env.NEXT_PUBLIC_APP_STORE_URL, '/api/download/ios'),
-  android: storeUrl(
-    process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL,
-    'https://play.google.com/store/apps/details?id=com.ironix'
-  ),
+  ios: storeUrl(process.env.NEXT_PUBLIC_APP_STORE_URL, ''),
+  android: storeUrl(process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL, ''),
 };
 
 export const APP_CONFIG = {
